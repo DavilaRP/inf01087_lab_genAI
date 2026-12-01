@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+int main(void) {
+    int a, b, c;
+
+    printf("Entre tres numeros inteiros: ");
+    if (scanf("%d %d %d", &a, &b, &c) != 3) {
+        printf("Entrada invalida.\n");
+        return 1;
+    }
+
+    if (a == b && b == c) {
+        printf("Os tres valores sao iguais.\n");
+    } else if (a > b && a > c) {
+        printf("O maior valor eh %d.\n", a);
+    } else if (b > a && b > c) {
+        printf("O maior valor eh %d.\n", b);
+    } else if (c > a && c > b) {
+        printf("O maior valor eh %d.\n", c);
+    } else if (a == b && a > c) {
+        printf("Empate: o maior valor eh %d.\n", a);
+    } else if (a == c && a > b) {
+        printf("Empate: o maior valor eh %d.\n", a);
+    } else {
+        printf("Empate: o maior valor eh %d.\n", b);
+    }
+
+    return 0;
+}
