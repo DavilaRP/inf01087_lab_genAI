@@ -1,0 +1,41 @@
+#include <stdio.h>
+
+#define QTD_VALORES 3
+
+int main(void) {
+    int valores[QTD_VALORES];
+
+    printf("Entre tres numeros inteiros: ");
+    for (int i = 0; i < QTD_VALORES; i++) {
+        if (scanf("%d", &valores[i]) != 1) {
+            fprintf(stderr, "Erro: entrada invalida.\n");
+            return 1;
+        }
+    }
+
+    // Determina o maior valor percorrendo os elementos uma unica vez.
+    int maior = valores[0];
+    for (int i = 1; i < QTD_VALORES; i++) {
+        if (valores[i] > maior) {
+            maior = valores[i];
+        }
+    }
+
+    // Conta quantas vezes o maior valor aparece para distinguir unico, empate ou todos iguais.
+    int ocorrencias_maior = 0;
+    for (int i = 0; i < QTD_VALORES; i++) {
+        if (valores[i] == maior) {
+            ocorrencias_maior++;
+        }
+    }
+
+    if (ocorrencias_maior == QTD_VALORES) {
+        printf("Os tres valores sao iguais.\n");
+    } else if (ocorrencias_maior > 1) {
+        printf("Empate: o maior valor eh %d.\n", maior);
+    } else {
+        printf("O maior valor eh %d.\n", maior);
+    }
+
+    return 0;
+}
