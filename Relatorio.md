@@ -2,7 +2,7 @@
 - nome da ferramenta utilizada: Gemini.
 - data de uso: 1 de Dezembro de 2026.
 - versão gratuita ou paga: Gratuita.
-- O link para sua conversa: https://share.gemini.google/2RKU67fGr8hA
+- O link para sua conversa: https://share.gemini.google/zmGN5qYBLud0
 
 **Parte 2:**
 Como as respostas diferem:
